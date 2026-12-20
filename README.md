@@ -1,8 +1,10 @@
 # Stock Market Data Analysis and Visualization
 
-A Data Visualization using Python (DVP) project for educational exploration of five Indian equities: TCS, INFY, RELIANCE, HDFCBANK and ITC. The included dataset is synthetic, deterministic and is not live exchange data or investment advice.
+Data Visualization using Python (DVP) academic project for exploring five Indian equities: TCS, INFY, RELIANCE, HDFCBANK and ITC.
 
-## Run the Python analysis
+**[Open the interactive web dashboard](https://varshith18-01.github.io/Stock-Market-Data-Analysis/)** · [Original PBL report](PBL_Report.pdf)
+
+## Run locally
 
 ```sh
 pip install -r requirements.txt
@@ -10,14 +12,23 @@ python generate_data.py
 python stock_market_analyzer.py
 ```
 
-The analysis cleans daily OHLCV data, calculates daily returns, SMA20/SMA50, annualised volatility, risk/return, monthly volume, RSI14, Bollinger Bands and return correlations. It saves charts to `output/` and opens an interactive Matplotlib dashboard.
+Use `python stock_market_analyzer.py --no-show` to generate charts without opening the desktop window. To run the browser dashboard locally, use `python -m http.server 8000` and open http://localhost:8000.
 
-## Web prototype
+## Project files
 
-Open `index.html` or use GitHub Pages to select a stock, date range, moving averages, inspect risk and return, and download the simulated dataset.
+- `generate_data.py`: deterministic synthetic daily OHLCV data generator
+- `stock_data.csv`: 3,800 observations across five symbols from Jan 2023 to Nov 2025
+- `stock_market_analyzer.py`: data cleaning, trend, returns, annualised volatility, risk/return, monthly volume, RSI, Bollinger Bands and correlation; saves charts in `output/` and opens a Matplotlib dashboard
+- `index.html`: responsive interactive dashboard with stock and range selectors, charts, correlation matrix, comparison and CSV download
+- `PBL_Report.pdf`: supplied project report, retained unchanged
+- `requirements.txt`: Python dependencies
 
 ## Outcome mapping
 
-PO1, PO2, PO3, PO4, PO5, PO9, PO10, PO11; PSO1, PSO2, PSO3; SDG4, SDG8, SDG9, SDG10.
+- PO1, PO2, PO3, PO4, PO5, PO9, PO10, PO11
+- PSO1, PSO2, PSO3
+- SDG4, SDG8, SDG9, SDG10
 
-The sample dataset and source are reconstructed from the supplied PBL report for demonstration; sampled figures may differ from the report's original screenshots.
+## Data note
+
+This project uses **simulated**, not actual or live exchange prices. The implementation and sample dataset are reconstructed from the supplied report; numerical results may differ from the original screenshots. For education only, not investment advice.
